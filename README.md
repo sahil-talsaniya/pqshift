@@ -2,7 +2,7 @@
 
 pqshift scans repositories for quantum-vulnerable cryptography and unprotected TLS runtimes, ranks what to fix first, and uses AI to draft replacements. It checks every draft on a temporary copy, and writes nothing to your source files until a named reviewer approves it.
 
-The repository includes `sample_bank`, a seven-file Python bank app with RSA and ECC wired into passports, card numbers, payments, statements, partner keys, the audit log, and login tokens.
+The repository includes `sample_bank`, a 10-module Python bank app with RSA and ECC wired into passports, card numbers, payments, statements, partner keys, the audit log, and login tokens.
 
 ## Set it up
 
